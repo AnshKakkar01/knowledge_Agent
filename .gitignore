@@ -1,0 +1,76 @@
+# =========================
+# Environment & Secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Virtual Environments
+# =========================
+venv/
+.venv/
+env/
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# IDEs
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# ChromaDB / Vector Stores
+# =========================
+memory/chroma/
+memory/chroma_db/
+chroma/
+chroma_db/
+
+# =========================
+# HuggingFace / Model Cache
+# =========================
+.cache/
+huggingface/
+
+# =========================
+# Build Artifacts
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Testing
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =========================
+# Operating System Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Keep SQLite Demo Database
+# =========================
+# We intentionally DO NOT ignore db/shop.db
+# because interviewers need sample data.
